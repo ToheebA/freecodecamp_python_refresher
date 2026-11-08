@@ -1,3 +1,5 @@
+#comment 1
+
 def validate_isbn(isbn, length):
     isbn = str(isbn)
 
