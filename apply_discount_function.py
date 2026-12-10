@@ -1,7 +1,3 @@
-#comment 1
-#comment 2
-#comment 3
-
 def apply_discount(price, discount):
     if not isinstance(price, (int, float)):
         return "The price should be a number"
