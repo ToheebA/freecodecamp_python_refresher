@@ -1,7 +1,3 @@
-#comment 1
-#comment 2
-#comment 3
-
 class Category:
     def __init__(self, name):
         self.ledger = []
