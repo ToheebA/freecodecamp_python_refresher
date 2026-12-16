@@ -1,8 +1,3 @@
-#movie ticket booking calculator
-#comment 1
-#comment 2
-#comment 3
-
 base_price = 15
 age = 21
 seat_type = 'Gold'
