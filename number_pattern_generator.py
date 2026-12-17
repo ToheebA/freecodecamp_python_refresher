@@ -1,9 +1,3 @@
-#number pattern generator
-#comment 1
-#comment 2
-#comment 3
-#comment 4
-
 def number_pattern(n):
     if not isinstance(n, int):
         return "Argument must be an integer value."
