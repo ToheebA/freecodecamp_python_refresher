@@ -1,7 +1,3 @@
-#comment 1
-#comment 2
-#comment 3
-
 def pin_extractor(poems):
     secret_codes = []
     for poem in poems:    
