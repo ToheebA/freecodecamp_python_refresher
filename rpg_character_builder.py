@@ -1,13 +1,3 @@
-#rpg character builder
-#comment 1
-#comment 2
-#comment 3
-#comment 4
-#comment 5
-#comment 6
-#comment 7
-#comment 8
-
 def create_character(name, strength, intelligence, charisma):
     if not isinstance(name, str):
         return 'The character name should be a string'
