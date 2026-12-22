@@ -1,8 +1,3 @@
-#comment 1
-#comment 2
-#comment 3
-#comment 4
-
 test_settings = {'theme': 'light', 'volume': 'medium'}
 
 def add_setting(settings, kv):
