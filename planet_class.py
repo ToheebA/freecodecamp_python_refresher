@@ -1,7 +1,3 @@
-#comment 1
-#comment 2
-#comment 3
-
 class Planet:
     def __init__(self, name, planet_type, star):
         if not isinstance(name, str) or not isinstance(planet_type, str) or not isinstance(star, str):
